@@ -1,0 +1,238 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth; 
+}
+
+body {
+    background-color: #FAF5F0; 
+    color: #2B2B2B; 
+}
+
+header {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #B57C60; 
+    letter-spacing: 2px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #555555;
+    margin-right: 25px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #B57C60;
+}
+
+.hero {
+    background: linear-gradient(135deg, #F3ECE6 0%, #E6D7CD 100%);
+    padding: 100px 8%;
+    text-align: center;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    color: #2B2B2B;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #666666;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+}
+
+.btn-main {
+    display: inline-block;
+    background-color: #B57C60;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 35px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(181, 124, 96, 0.3);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-main:hover {
+    background-color: #966249;
+    transform: translateY(-2px);
+}
+
+.products {
+    padding: 60px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #2B2B2B;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #B57C60;
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+.products-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    border: 1px solid #F0ECE7;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: right;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.product-card .badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #E2B49A;
+    color: #ffffff;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.product-img-placeholder {
+    width: 100%;
+    height: 220px;
+    background-color: #FAF6F2;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    color: #888888;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    color: #2B2B2B;
+    margin-bottom: 8px;
+}
+
+.product-card .description {
+    font-size: 13px;
+    color: #777777;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    height: 40px;
+}
+
+.price-row {
+    margin-bottom: 15px;
+}
+
+.product-card .price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #B57C60;
+}
+
+.btn-add {
+    width: 100%;
+    background-color: #ffffff;
+    color: #B57C60;
+    border: 2px solid #B57C60;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-add:hover {
+    background-color: #B57C60;
+    color: #ffffff;
+}
+
+.about {
+    background-color: #F5EBE1;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.about-content h2 {
+    font-size: 26px;
+    color: #2B2B2B;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    font-size: 15px;
+    color: #555555;
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #2B2B2B;
+    color: #ffffff;
+    padding: 40px 8% 20px 8%;
+    text-align: center;
+}
+
+.footer-brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #E2B49A;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #888888;
+    border-top: 1px solid #3D3D3D;
+    padding-top: 15px;
+}

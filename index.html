@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر لورا للميكب | Lura Makeup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="logo.jpg" alt="LURA MAKEUP LOGO" style="height: 45px; width: auto; object-fit: contain; vertical-align: middle;">
+        </div>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#products-section">المنتجات</a>
+            <a href="#about-section">من نحن</a>
+            <a href="#contact-section">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <img src="header.jpg" alt="إعلان مجموعة لورا المخملية" style="width: 100%; max-width: 1100px; height: auto; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 20px;">
+            
+            <h1>مجموعة لورا المخملية الجديدة</h1>
+            <p>اكتشفي سر الإشراقة الطبيعية والجمال المستدام مع منتجاتنا النباتية 100%</p>
+            <a href="#products-section" class="btn-main">تسوقي الآن</a>
+        </div>
+    </section>
+
+    <section id="products-section" class="products">
+        <h2 class="section-title">أحدث منتجاتنا الأنيقة</h2>
+        <div class="products-container">
+            
+            <div class="product-card">
+                <div class="badge">الأكثر مبيعاً</div>
+                <div class="product-img-placeholder">
+                    <img src="Lipstick.jpg" alt="أحمر شفاه مخملي" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;">
+                </div>
+                <h3>أحمر شفاه مخملي (Velvet Rose)</h3>
+                <p class="description">قوام مطفي ناعم يدوم طوال اليوم دون جفاف.</p>
+                <div class="price-row">
+                    <span class="price">85 ر.س</span>
+                </div>
+                <button class="btn-add" onclick="addToCart('أحمر شفاه مخملي')">إضافة للسلة</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-placeholder">
+                    <img src="foundation.jpg" alt="كريم أساس مرطب" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;">
+                </div>
+                <h3>كريم أساس مرطب (Hydrating Foundation)</h3>
+                <p class="description">تغطية مثالية وخفيفة تمنح بشرتكِ إشراقة طبيعية.</p>
+                <div class="price-row">
+                    <span class="price">145 ر.س</span>
+                </div>
+                <button class="btn-add" onclick="addToCart('كريم أساس مرطب')">إضافة للسلة</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-placeholder">
+                    <img src="blush.jpg" alt="بلاشر مضيء" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;">
+                </div>
+                <h3>بلاشر مضيء (Amber Glow)</h3>
+                <p class="description">لمسة حيوية دافئة تبرز جمال وجنتيكِ بلمعان ساحر.</p>
+                <div class="price-row">
+                    <span class="price">90 ر.س</span>
+                </div>
+                <button class="btn-add" onclick="addToCart('بلاشر مضيء')">إضافة للسلة</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about-section" class="about">
+        <div class="about-content">
+            <h2>قصة Lura Makeup</h2>
+            <p>تأسس متجر لورا ليقدم مفهومًا جديدًا في عالم التجميل يدمج بين الفخامة المخملية والمكونات الطبيعية الآمنة على البشرة. كل منتج مصمم بدقة ليبرز جمالكِ الفريد ويمنحكِ الثقة التي تستحقينها في كل إطلالة.</p>
+        </div>
+    </section>
+
+    <section id="contact-section" style="padding: 60px 8%; background-color: #FAF5F0; text-align: center;">
+        <h2 class="section-title">تواصل معنا</h2>
+        <p style="color: #666; margin-bottom: 30px; font-size: 15px;">يسعدنا استقبال استفساراتكِ واقتراحاتكِ دائماً</p>
+        <div style="max-width: 500px; margin: 0 auto; background-color: #ffffff; padding: 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.02); border: 1px solid #F0ECE7;">
+            <form onsubmit="event.preventDefault(); alert('✨ شكراً لتواصلكِ معنا! تم إرسال رسالتكِ بنجاح وسنقوم بالرد عليكِ قريباً.');">
+                <input type="text" placeholder="الاسم الكامل" required style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #E6D7CD; border-radius: 8px; font-size: 14px; background-color: #FAF8F6;">
+                <input type="email" placeholder="البريد الإلكتروني" required style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #E6D7CD; border-radius: 8px; font-size: 14px; background-color: #FAF8F6;">
+                <textarea placeholder="رسالتكِ هنا..." rows="4" required style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #E6D7CD; border-radius: 8px; font-size: 14px; background-color: #FAF8F6; resize: none;"></textarea>
+                <button type="submit" class="btn-main" style="width: 100%; border: none; cursor: pointer;">إرسال الرسالة</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contact-section">
+        <div class="footer-container">
+            <p class="footer-brand">LURA MAKEUP</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
